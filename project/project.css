@@ -1,0 +1,190 @@
+body {
+    background-image: url('background 1.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size:100%;
+     }
+     
+    h1{
+        font-size: 100px;
+        color:whitesmoke;
+        text-shadow:5px 5px 3px rgb(44, 44, 158);
+        text-align:center;
+        margin-top: 300px;
+    }
+    h2{
+        margin-top:300px;
+        font-size: 100px;
+        color:rgb(255, 255, 255);
+        text-align:center;
+        margin-bottom:100px;   
+        text-shadow:5px 5px 3px rgb(69, 69, 168);
+    }
+    h3{
+        font-size:50px;
+        color:rgb(255, 255, 255);
+        text-shadow:5px 5px 3px rgb(69, 69, 168);  
+    }
+    h4{
+        font-size: 75px;
+        color:rgb(255, 255, 255);
+        text-align:center;
+        margin-bottom:50px;   
+        text-shadow:5px 5px 3px rgb(69, 69, 168);
+    }
+    h5{
+        font-size:50px;
+        color:rgb(255, 255, 255);
+        text-shadow:5px 5px 3px rgb(69, 69, 168);  
+    }
+    .under1{
+        background-color: rgb(0, 0, 0);
+        margin-top:1000px;
+    }
+    .nav{
+        z-index: 9;
+        text-align: center;
+        top:0px;
+        background-color:rgb(32, 32, 32);
+        position:fixed;
+        width:100%;
+    }
+    .bottom{
+        text-align: center;
+        background-color:rgb(32, 32, 32);  
+        width:100%; 
+    }
+    .a{
+    text-align: center;
+    color:rgb(255, 255, 255);
+    font-size:30px;
+    display:block;
+    text-decoration:none;
+    padding:20px;
+    text-shadow:2px 2px 2px rgba(255, 255, 255, 0.4)
+    }
+    .a:hover{
+        color:rgb(255, 255, 255);
+    background:rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    cursor:pointer
+    }
+    .b{
+        text-align: center;
+        color:rgb(255, 255, 255);
+        font-size:30px;
+        display:block;
+        text-decoration:none;
+        text-shadow:2px 2px 2px rgba(255, 255, 255, 0.4)
+        }
+        .b:hover{
+            cursor:pointer
+        }
+    .img{
+        width:500px;
+        height:auto;
+    }
+    .background2{
+        background-image:url(super_mario_background.jpg);
+        height:1000px;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size:100%;
+    }
+    .background3{
+        background-image:url(ps1.jpg);
+        height:1000px;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size:100%;
+    }
+    .background4{
+        background-image:url(second.png);
+        height:1000px;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size:100%;
+    }
+    .background5{
+        background-image:url(four.png);
+        height:1000px;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size:100%;
+    }
+    .logo {
+        width:100px;
+        height:100px;
+    }
+    .gens{
+        width:24%;
+        height: auto;
+    }
+    .center{
+    text-align: center;
+    }
+    .pictures{width:24.5%;
+        transition: transform .2s;
+          height:auto;}
+          .pictures:hover {
+        transform: scale(1.025);
+      }
+      #cookie-container {
+        position: relative;
+        text-align: center;
+      }
+      
+      #cookie {
+        width: 500px;
+        height: 500px;
+        cursor: pointer;
+      }
+      
+      #clicks {
+        font-size: 50px;
+        color:rgb(255, 255, 255);
+        text-align:center;
+        margin-bottom:50px;   
+        text-shadow:5px 5px 3px rgb(69, 69, 168);
+      }
+      #upgrade-container {
+        margin-top: 50px;
+      }
+      
+      #upgrade-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      #upgrade-list li {
+        margin: 10px 0;
+        display: flex;
+        align-items: center;
+      }
+      
+      #upgrade-list li span {
+        flex: 1;
+        font-size: 50px;
+        color:rgb(255, 255, 255);
+        text-align:center;
+        margin-bottom:50px;   
+        text-shadow:5px 5px 3px rgb(69, 69, 168);
+      }
+      
+      #upgrade-list li button {
+        font-size: 18px;
+        padding: 5px 10px;
+        border-radius: 5px;
+        background-color: #ccc;
+        border: none;
+        cursor: pointer;
+      }
+      
+      #upgrade-list li button:hover {
+        background-color: #ddd;
+      }
+      button{
+        height:100px;
+        width:200px;
+      }
